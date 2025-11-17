@@ -69,3 +69,7 @@ h2{
   color: #eb7100;
   text-transform: uppercase;
 }
+
+ol{
+  list-style-image: url(bogyo.png);
+}
